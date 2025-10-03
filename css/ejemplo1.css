@@ -1,0 +1,33 @@
+.green{
+    background-color: green;
+}
+.red{
+    background-color: red;
+}
+.yellow{
+    background-color: yellow;
+}
+.blue{
+    background-color: blue;
+    height: 200px;
+}
+.gray{
+    background-color: gray;
+    height: 200px;
+}    
+.black{
+    background-color: black;
+    height: 200px;
+}
+.orange{
+    background-color: orange;
+}
+.box{
+    height: 50px;
+}
+.fila-contenedores{
+    height: 500px;
+}
+.bigbox{
+    height: 400px;
+}

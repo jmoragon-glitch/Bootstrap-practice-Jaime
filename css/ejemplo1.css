@@ -14,7 +14,7 @@
 .gray{
     background-color: gray;
     height: 200px;
-}    
+}
 .black{
     background-color: black;
     height: 200px;
@@ -30,4 +30,7 @@
 }
 .bigbox{
     height: 400px;
+}
+.biggerbox{
+    height: 700px;
 }

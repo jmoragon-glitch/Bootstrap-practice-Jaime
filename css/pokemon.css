@@ -8,6 +8,7 @@
     --azul:#1b53ba;
     --negro:#313131;
     --morado:#855ac9;
+    --rosa: #ff90c4;
     font-family: Arial;
 }
 
@@ -17,6 +18,10 @@
     align-items: center;
     justify-content: center;
     font-size: 14px;
+    flex: 1 1 0%;    /*flex: 1 = flex: 1 1 0% = flex-grow: 1
+    (permite que el elemento crezca para llenar el espacio disponible), flex-shrink: 1
+    (permite que el elemento se encoja si no hay suficiente espacio) y flex-basis: 0%
+    (tamaño base inicial del elemento antes de distribuir el espacio sobrante) */
 }
 
 .nav-btn:nth-child(1){
@@ -79,6 +84,7 @@
     color: #fff;
 
 }
+
 .evento{
     background-color: var(--amarillo);
     padding: 0px;
@@ -90,8 +96,99 @@
     color: #fff;
     font-size: 22px;
 }
+
+
 .evento header{
     min-height: 325px;
     background-image: url(../imgs/pokemon-tcg.png);
     background-size: cover; /* cubrir el 100% del ancho del contendeor padre*/
+}
+
+.megaevolucion p{
+    color: #fff;
+    font-size: 22px;
+}
+
+.megaevolucion{
+    background-color: var(--negro);
+    padding: 0px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.megaevolucion header{
+    min-height: 325px;
+    background-image: url(../imgs/megaevolucion.png);
+    background-size: cover;
+}
+
+.Acero p{
+    color: #fff;
+    font-size: 22px;
+}
+
+.Acero{
+    background-color: var(--rosa);
+    padding: 0px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.Acero header{
+    min-height: 325px;
+    background-image: url(../imgs/Acero.png);
+    background-size: cover;
+}
+
+.Deluxe p{
+    color: #fff;
+    font-size: 22px;
+}
+
+.Deluxe{
+    background-color: var(--anaranjado);
+    padding: 0px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.Deluxe header{
+    min-height: 325px;
+    background-image: url(../imgs/Deluxe.png);
+    background-size: cover;
+}
+
+.viajeJapon p{
+    color: #fff;
+    font-size: 22px;
+}
+
+.viajeJapon{
+    background-color: var(--morado);
+    padding: 0px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.viajeJapon header{
+    min-height: 325px;
+    background-image: url(../imgs/Japon.png);
+    background-size: cover;
+}
+.Horizontes p{
+    color: #fff;
+    font-size: 22px;
+}
+
+.Horizontes{
+    background-color: var(--celeste);
+    padding: 0px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.Horizontes header{
+    min-height: 325px;
+    background-image: url(../imgs/Horizontes.png);
+    background-size: cover;
+}
+.row{
+    display: flex;
+    margin: 15px;
+    column-gap: 30 px;
 }
